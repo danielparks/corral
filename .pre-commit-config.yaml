@@ -39,13 +39,13 @@ repos:
       # - id: no-commit-to-branch
       #   priority: 0
   - repo: https://github.com/crate-ci/typos
-    rev: v1.52.2
+    rev: v1.53.0
     hooks:
       - id: typos
         args: []
         priority: 0
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
         args:
